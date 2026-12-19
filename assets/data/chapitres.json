@@ -1,0 +1,64 @@
+{
+  "chapitres": [
+    {
+      "id": 1,
+      "titre": "Les voyelles",
+      "icone": "🍍",
+      "mots": [
+        { "mot": "ananas", "image": "🍍", "syllabe_manquante": "a", "distracteurs": ["e", "i", "o"] },
+        { "mot": "lit", "image": "🛏️", "syllabe_manquante": "i", "distracteurs": ["a", "o", "u"] },
+        { "mot": "pomme", "image": "🍎", "syllabe_manquante": "o", "distracteurs": ["a", "i", "u"] },
+        { "mot": "lune", "image": "🌙", "syllabe_manquante": "u", "distracteurs": ["a", "o", "i"] },
+        { "mot": "cheval", "image": "🐴", "syllabe_manquante": "e", "distracteurs": ["a", "i", "o"] },
+        { "mot": "chat", "image": "🐱", "syllabe_manquante": "a", "distracteurs": ["e", "o", "u"] },
+        { "mot": "vélo", "image": "🚲", "syllabe_manquante": "o", "distracteurs": ["a", "e", "i"] },
+        { "mot": "tortue", "image": "🐢", "syllabe_manquante": "u", "distracteurs": ["a", "e", "i"] }
+      ]
+    },
+    {
+      "id": 2,
+      "titre": "Les consonnes",
+      "icone": "🐰",
+      "mots": [
+        { "mot": "mouton", "image": "🐑", "syllabe_manquante": "m", "distracteurs": ["p", "t", "l"] },
+        { "mot": "pomme", "image": "🍎", "syllabe_manquante": "p", "distracteurs": ["m", "t", "r"] },
+        { "mot": "tomate", "image": "🍅", "syllabe_manquante": "t", "distracteurs": ["m", "l", "p"] },
+        { "mot": "lapin", "image": "🐰", "syllabe_manquante": "l", "distracteurs": ["r", "p", "t"] },
+        { "mot": "rat", "image": "🐀", "syllabe_manquante": "r", "distracteurs": ["l", "m", "t"] },
+        { "mot": "maison", "image": "🏠", "syllabe_manquante": "m", "distracteurs": ["p", "r", "l"] },
+        { "mot": "pain", "image": "🍞", "syllabe_manquante": "p", "distracteurs": ["t", "m", "r"] },
+        { "mot": "lion", "image": "🦁", "syllabe_manquante": "l", "distracteurs": ["r", "m", "p"] }
+      ]
+    },
+    {
+      "id": 3,
+      "titre": "Les syllabes",
+      "icone": "🦙",
+      "mots": [
+        { "mot": "lama", "image": "🦙", "syllabe_manquante": "ma", "distracteurs": ["pa", "ti", "lo"] },
+        { "mot": "papa", "image": "👨", "syllabe_manquante": "pa", "distracteurs": ["ma", "lo", "ri"] },
+        { "mot": "tipi", "image": "⛺", "syllabe_manquante": "ti", "distracteurs": ["ta", "mu", "lo"] },
+        { "mot": "vélo", "image": "🚲", "syllabe_manquante": "lo", "distracteurs": ["la", "ri", "to"] },
+        { "mot": "riz", "image": "🍚", "syllabe_manquante": "ri", "distracteurs": ["ra", "li", "mu"] },
+        { "mot": "mur", "image": "🧱", "syllabe_manquante": "mu", "distracteurs": ["ma", "pu", "lo"] },
+        { "mot": "salade", "image": "🥗", "syllabe_manquante": "la", "distracteurs": ["ma", "lo", "ti"] },
+        { "mot": "moto", "image": "🏍️", "syllabe_manquante": "to", "distracteurs": ["ti", "po", "lo"] }
+      ]
+    },
+    {
+      "id": 4,
+      "titre": "Les mots",
+      "icone": "⛵",
+      "mots": [
+        { "mot": "bateau", "image": "⛵", "syllabe_manquante": "ba", "distracteurs": ["pa", "ma", "la"] },
+        { "mot": "gâteau", "image": "🎂", "syllabe_manquante": "teau", "distracteurs": ["to", "ti", "lo"] },
+        { "mot": "lapin", "image": "🐰", "syllabe_manquante": "pin", "distracteurs": ["pan", "tin", "lin"] },
+        { "mot": "moto", "image": "🏍️", "syllabe_manquante": "mo", "distracteurs": ["ma", "po", "lo"] },
+        { "mot": "robot", "image": "🤖", "syllabe_manquante": "bot", "distracteurs": ["pot", "mot", "lot"] },
+        { "mot": "café", "image": "☕", "syllabe_manquante": "fé", "distracteurs": ["té", "pé", "lé"] },
+        { "mot": "souris", "image": "🐭", "syllabe_manquante": "ris", "distracteurs": ["lis", "mis", "pis"] },
+        { "mot": "melon", "image": "🍈", "syllabe_manquante": "lon", "distracteurs": ["ton", "ron", "mon"] }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+name: lire_syllabes
+description: "MVP hors ligne pour apprendre a lire (methode syllabique), 4-6 ans."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_tts: ^4.2.0
+  shared_preferences: ^2.3.0
+  audioplayers: ^6.1.0
+
+dev_dependencies:
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/chapitres.json
+    - assets/sounds/bravo.wav
+  fonts:
+    # Andika (SIL, OFL): typeface designed for beginning readers.
+    - family: Andika
+      fonts:
+        - asset: assets/fonts/Andika-Regular.ttf
+        - asset: assets/fonts/Andika-Bold.ttf
+          weight: 700
